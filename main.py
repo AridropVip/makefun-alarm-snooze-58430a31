@@ -25,7 +25,8 @@ def output_path():
 
 
 def main():
-    # Write the single line and end the file with a newline.
+    # Write the single line (130 characters, under the 140
+    # limit) and end the file with a newline.
     path = output_path()
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
